@@ -1348,13 +1348,16 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
      -->
 
 				<!-- ================= START FITUR KOMENTAR & RSVP ================= -->
+														
+		<!-- ================= END FITUR KOMENTAR & RSVP ================= -->	
+			<!-- ================= START FITUR KOMENTAR & RSVP (DENGAN ANIMASI) ================= -->
 		<div class="elementor-element elementor-element-78d10681 e-flex e-con-boxed e-con e-parent" data-id="78d10681" data-element_type="container" id="ucapan" style="padding: 40px 15px;">
 			<div class="e-con-inner" style="max-width: 600px; margin: 0 auto;">
 				<div class="elementor-element elementor-element-22f57dcb e-con-full e-flex e-con e-child" data-id="22f57dcb" data-element_type="container">
 					
-					<!-- JUDUL DI RAPIKAN KE TENGAH & WARNA MEWAH -->
-					<div style="text-align: center; margin-bottom: 25px;">
-						<p style="font-family: inherit; font-size: 14px; text-transform: uppercase; letter-spacing: 2px; color: #888; margin-bottom: 5px;">Ucapkan Sesuatu</p>
+					<!-- 1. ANIMASI JUDUL MELUNCUR DARI ATAS (revealatas) -->
+					<div class="revealatas" style="text-align: center; margin-bottom: 25px;">
+						<p style="font-family: inherit; font-size: 13px; text-transform: uppercase; letter-spacing: 3px; color: #888; margin-bottom: 6px;">Ucapkan Sesuatu</p>
 						<h2 style="font-family: 'Playfair Display', serif, inherit; font-size: 26px; color: #2c2c2c; font-weight: bold; margin: 0;">Berikan Ucapan &amp; Doa Restu</h2>
 					</div>
 
@@ -1365,7 +1368,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									.stats {
 										display: flex;
 										justify-content: space-between;
-										gap: 10px;
+										gap: 12px;
 										margin: 15px 0 25px 0;
 										text-align: center;
 									}
@@ -1373,10 +1376,15 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									.stat-box {
 										background: #ffffff;
 										flex: 1;
-										padding: 15px 5px;
+										padding: 16px 8px;
 										border-radius: 12px;
-										border: 1px solid #ececec;
-										box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+										border: 1px solid #eaeaea;
+										box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+										transition: transform 0.3s ease;
+									}
+
+									.stat-box:hover {
+										transform: translateY(-3px);
 									}
 
 									.stat-number {
@@ -1397,7 +1405,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 										padding: 25px 20px;
 										border-radius: 14px;
 										border: 1px solid #eaeaea;
-										box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+										box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
 									}
 
 									form#wishForm input,
@@ -1405,7 +1413,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									form#wishForm select {
 										width: 100%;
 										padding: 12px 14px;
-										margin-bottom: 15px;
+										margin-bottom: 14px;
 										border: 1px solid #dcdcdc;
 										border-radius: 8px;
 										box-sizing: border-box;
@@ -1413,14 +1421,15 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 										background: #fafafa;
 										font-size: 14px;
 										outline: none;
-										transition: 0.3s;
+										transition: all 0.3s ease;
 									}
 
 									form#wishForm input:focus,
 									form#wishForm textarea:focus,
 									form#wishForm select:focus {
-										border-color: #333;
-										background: #fff;
+										border-color: #2b2b2b;
+										background: #ffffff;
+										box-shadow: 0 0 0 2px rgba(43, 43, 43, 0.1);
 									}
 
 									form#wishForm textarea {
@@ -1428,7 +1437,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 										resize: vertical;
 									}
 
-									/* TOMBOL KIRIM ELEGANT */
+									/* TOMBOL KIRIM */
 									.button1 {
 										background-color: #2b2b2b;
 										color: #ffffff;
@@ -1440,20 +1449,37 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 										font-weight: 600;
 										letter-spacing: 1px;
 										width: 100%;
-										transition: 0.3s;
+										transition: all 0.3s ease;
 									}
 
 									.button1:hover {
-										background-color: #555555;
+										background-color: #4a4a4a;
+										transform: translateY(-2px);
+										box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 									}
 
-									/* DAFTAR KOMENTAR (KARTU PUTIH, TEKS HITAM JELAS) */
+									.button1:active {
+										transform: translateY(0);
+									}
+
+									/* DAFTAR KOMENTAR & ANIMASI MUNCUL */
 									.wishes-container {
 										margin-top: 30px;
 										max-width: 100%;
 										height: 380px;
 										padding: 5px;
 										overflow-y: auto;
+									}
+
+									@keyframes wishAppear {
+										from {
+											opacity: 0;
+											transform: translateY(18px);
+										}
+										to {
+											opacity: 1;
+											transform: translateY(0);
+										}
 									}
 
 									.wish {
@@ -1463,12 +1489,13 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 										margin-bottom: 12px;
 										border-radius: 12px;
 										box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+										animation: wishAppear 0.5s ease backwards;
 									}
 
 									.wish-name {
 										font-weight: bold;
 										font-size: 15px;
-										color: #222222 !important; /* Nama Tamu Hitam Pekat */
+										color: #222222 !important;
 										margin-bottom: 6px;
 										display: flex;
 										align-items: center;
@@ -1477,7 +1504,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 
 									.wish-message {
 										font-size: 14px;
-										color: #444444 !important; /* Isi Ucapan Abu Gelap Terbaca Jelas */
+										color: #444444 !important;
 										line-height: 1.5;
 										white-space: pre-line;
 									}
@@ -1502,7 +1529,8 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									}
 								</style>
 
-								<div class="stats">
+								<!-- 2. ANIMASI KOTAK STATISTIK POP-UP (revealin) -->
+								<div class="stats revealin">
 									<div class="stat-box">
 										<div class="stat-number" id="comment-count">0</div>
 										<div class="stat-label">Ucapan</div>
@@ -1517,20 +1545,23 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									</div>
 								</div>
 
-								<form id="wishForm">
-									<input type="text" id="name" name="name" required placeholder="Nama Anda">
-									<textarea id="message" name="message" required placeholder="Tuliskan ucapan dan doa restu..."></textarea>
-									<select id="attendance" name="attendance" required>
-										<option value="" disabled selected hidden>Konfirmasi Kehadiran</option>
-										<option value="Hadir">Hadir</option>
-										<option value="Tidak Hadir">Tidak Hadir</option>
-									</select>
+								<!-- 3. ANIMASI FORM MELUNCUR DARI BAWAH (reveal) -->
+								<div class="reveal">
+									<form id="wishForm">
+										<input type="text" id="name" name="name" required placeholder="Nama Anda">
+										<textarea id="message" name="message" required placeholder="Tuliskan ucapan dan doa restu..."></textarea>
+										<select id="attendance" name="attendance" required>
+											<option value="" disabled selected hidden>Konfirmasi Kehadiran</option>
+											<option value="Hadir">Hadir</option>
+											<option value="Tidak Hadir">Tidak Hadir</option>
+										</select>
 
-									<button type="submit" class="button1">KIRIM UCAPAN</button>
-								</form>
+										<button type="submit" class="button1">KIRIM UCAPAN</button>
+									</form>
+								</div>
 
-								<!-- Tempat Menampilkan Daftar Ucapan -->
-								<div class="wishes-container" id="wishesContainer"></div>
+								<!-- 4. DAFTAR KOMENTAR (reveal) -->
+								<div class="wishes-container reveal" id="wishesContainer"></div>
 
 								<script>
 									const scriptUrl = 'https://script.google.com/macros/s/AKfycbz4RKBN9_pesYKtnZUkYJOFZEPBEZrvlpnB3ORUJovLn_ysIdKJLL1jIkvC-mxx2oSP/exec';
@@ -1594,9 +1625,11 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 												const container = document.getElementById('wishesContainer');
 												container.innerHTML = '';
 
-												data.reverse().forEach(wish => {
+												data.reverse().forEach((wish, index) => {
 													const wishElement = document.createElement('div');
 													wishElement.className = 'wish';
+													// Animasi berurutan bertingkat (stagger)
+													wishElement.style.animationDelay = (index * 0.08) + 's';
 
 													const attendanceIcon = wish.attendance === 'Hadir'
 														? '<span class="attendance-icon icon-hadir">✓</span>'
@@ -1628,8 +1661,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 				</div>
 			</div>
 		</div>
-		<!-- ================= END FITUR KOMENTAR & RSVP ================= -->	
-			
+		<!-- ================= END FITUR KOMENTAR & RSVP (DENGAN ANIMASI) ================= -->
     
 		<div class="elementor-element elementor-element-43f1a15b e-flex e-con-boxed e-con e-parent" data-id="43f1a15b" data-element_type="container">
 					<div class="e-con-inner">
