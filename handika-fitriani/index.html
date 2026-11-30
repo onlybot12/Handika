@@ -1347,116 +1347,128 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 				</div>
      -->
 
-			<!-- ================= START FITUR KOMENTAR & RSVP ================= -->
-		<div class="elementor-element elementor-element-78d10681 e-flex e-con-boxed e-con e-parent" data-id="78d10681" data-element_type="container" id="ucapan">
-			<div class="e-con-inner">
-				<div class="elementor-element elementor-element-22f57dcb e-con-full e-flex e-con e-child" data-id="22f57dcb" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+				<!-- ================= START FITUR KOMENTAR & RSVP ================= -->
+		<div class="elementor-element elementor-element-78d10681 e-flex e-con-boxed e-con e-parent" data-id="78d10681" data-element_type="container" id="ucapan" style="padding: 40px 15px;">
+			<div class="e-con-inner" style="max-width: 600px; margin: 0 auto;">
+				<div class="elementor-element elementor-element-22f57dcb e-con-full e-flex e-con e-child" data-id="22f57dcb" data-element_type="container">
 					
-					<div class="elementor-element elementor-element-8d9bb36 reveal elementor-widget elementor-widget-heading" data-id="8d9bb36" data-element_type="widget" data-widget_type="heading.default">
-						<div class="elementor-widget-container">
-							<h2 class="elementor-heading-title elementor-size-default">Ucapkan Sesuatu</h2>
-						</div>
-					</div>
-					
-					<div class="elementor-element elementor-element-3a4f7924 revealin elementor-widget elementor-widget-heading" data-id="3a4f7924" data-element_type="widget" data-widget_type="heading.default">
-						<div class="elementor-widget-container">
-							<h1 class="elementor-heading-title elementor-size-default">Berikan Ucapan &amp; Doa Restu</h1>
-						</div>
+					<!-- JUDUL DI RAPIKAN KE TENGAH & WARNA MEWAH -->
+					<div style="text-align: center; margin-bottom: 25px;">
+						<p style="font-family: inherit; font-size: 14px; text-transform: uppercase; letter-spacing: 2px; color: #888; margin-bottom: 5px;">Ucapkan Sesuatu</p>
+						<h2 style="font-family: 'Playfair Display', serif, inherit; font-size: 26px; color: #2c2c2c; font-weight: bold; margin: 0;">Berikan Ucapan &amp; Doa Restu</h2>
 					</div>
 
-					<div class="elementor-element elementor-element-543f32a0 revealatas elementor-widget elementor-widget-weddingpress-kit2" data-id="543f32a0" data-element_type="widget" data-widget_type="weddingpress-kit2.default">
+					<div class="elementor-element elementor-element-543f32a0" data-id="543f32a0">
 						<div class="elementor-widget-container">
 								<style>
+									/* KOTAK STATISTIK */
 									.stats {
-										background-color: #00000000;
 										display: flex;
-										justify-content: space-around;
-										margin: 10px 0;
+										justify-content: space-between;
+										gap: 10px;
+										margin: 15px 0 25px 0;
 										text-align: center;
 									}
 
 									.stat-box {
-										background: white;
-										width: 90px;
-										height: 90px;
-										border-radius: 8px;
-										align-content: center;
-										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+										background: #ffffff;
+										flex: 1;
+										padding: 15px 5px;
+										border-radius: 12px;
+										border: 1px solid #ececec;
+										box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
 									}
 
 									.stat-number {
 										font-size: 24px;
 										font-weight: bold;
-										color: #865c00;
+										color: #2c2c2c;
 									}
 
+									.stat-label {
+										font-size: 12px;
+										color: #777;
+										margin-top: 4px;
+									}
+
+									/* FORM INPUT */
 									form#wishForm {
-										background: white;
-										padding: 20px;
-										border-radius: 8px;
-										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-									}
-
-									form#wishForm label {
-										display: block;
-										margin-bottom: 8px;
-										font-weight: bold;
+										background: #ffffff;
+										padding: 25px 20px;
+										border-radius: 14px;
+										border: 1px solid #eaeaea;
+										box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
 									}
 
 									form#wishForm input,
 									form#wishForm textarea,
 									form#wishForm select {
 										width: 100%;
-										padding: 10px;
+										padding: 12px 14px;
 										margin-bottom: 15px;
-										border: 1px solid #ddd;
-										border-radius: 4px;
+										border: 1px solid #dcdcdc;
+										border-radius: 8px;
 										box-sizing: border-box;
-										color: #333;
+										color: #333333;
+										background: #fafafa;
+										font-size: 14px;
+										outline: none;
+										transition: 0.3s;
+									}
+
+									form#wishForm input:focus,
+									form#wishForm textarea:focus,
+									form#wishForm select:focus {
+										border-color: #333;
+										background: #fff;
 									}
 
 									form#wishForm textarea {
-										height: 100px;
+										height: 90px;
 										resize: vertical;
 									}
 
+									/* TOMBOL KIRIM ELEGANT */
 									.button1 {
-										background-color: #d89400;
-										color: white;
+										background-color: #2b2b2b;
+										color: #ffffff;
 										border: none;
-										padding: 12px 20px;
-										border-radius: 4px;
+										padding: 14px;
+										border-radius: 8px;
 										cursor: pointer;
-										font-size: 16px;
+										font-size: 14px;
+										font-weight: 600;
+										letter-spacing: 1px;
 										width: 100%;
-										font-weight: bold;
+										transition: 0.3s;
 									}
 
 									.button1:hover {
-										background-color: #865c00;
+										background-color: #555555;
 									}
 
+									/* DAFTAR KOMENTAR (KARTU PUTIH, TEKS HITAM JELAS) */
 									.wishes-container {
 										margin-top: 30px;
 										max-width: 100%;
-										height: 300px;
-										padding: 10px;
+										height: 380px;
+										padding: 5px;
 										overflow-y: auto;
 									}
 
 									.wish {
-										max-width: 100%;
-										padding: 12px;
-										margin-bottom: 10px;
-										border-radius: 8px;
-										background-color: rgba(255, 255, 255, 0.08);
-										border: 1px solid rgba(255, 255, 255, 0.15);
-										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+										background: #ffffff;
+										border: 1px solid #eaeaea;
+										padding: 16px;
+										margin-bottom: 12px;
+										border-radius: 12px;
+										box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
 									}
 
 									.wish-name {
 										font-weight: bold;
-										color: #ffffff;
+										font-size: 15px;
+										color: #222222 !important; /* Nama Tamu Hitam Pekat */
 										margin-bottom: 6px;
 										display: flex;
 										align-items: center;
@@ -1464,74 +1476,64 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 									}
 
 									.wish-message {
-										margin-bottom: 2px;
-										color: #e0e0e0;
+										font-size: 14px;
+										color: #444444 !important; /* Isi Ucapan Abu Gelap Terbaca Jelas */
+										line-height: 1.5;
 										white-space: pre-line;
 									}
 
 									.attendance-icon {
 										display: inline-block;
-										width: 20px;
-										height: 20px;
+										width: 22px;
+										height: 22px;
 										text-align: center;
-										line-height: 20px;
+										line-height: 22px;
 										border-radius: 50%;
 										font-size: 12px;
 										color: white;
 									}
 
 									.icon-hadir {
-										background-color: #4CAF50;
+										background-color: #2e7d32;
 									}
 
 									.icon-tidak-hadir {
-										background-color: #f44336;
+										background-color: #d32f2f;
 									}
 								</style>
 
-								<div class='cui-wrapper cui-facebook cui-border' style='overflow: hidden;'>
-									<div class="stats">
-										<div class="stat-box">
-											<div class="stat-number" id="comment-count">0</div>
-											<div style="color: #444;">Ucapan</div>
-										</div>
-										<div class="stat-box">
-											<div class="stat-number" id="attend-count">0</div>
-											<div style="color: #444;">Hadir</div>
-										</div>
-										<div class="stat-box">
-											<div class="stat-number" id="not-attend-count">0</div>
-											<div style="color: #444;">Tidak Hadir</div>
-										</div>
+								<div class="stats">
+									<div class="stat-box">
+										<div class="stat-number" id="comment-count">0</div>
+										<div class="stat-label">Ucapan</div>
 									</div>
-
-									<div class="cui-clearfix cui-wrap-form ">
-										<div class='cui-container-form'>
-											<div class='respond cui-clearfix'>
-												<form id="wishForm">
-													<input type="text" id="name" name="name" required placeholder="Nama Anda">
-													<textarea id="message" name="message" required placeholder="Tulis Ucapan & Doa Restu..."></textarea>
-													<select id="attendance" name="attendance" required>
-														<option value="" disabled selected hidden>Pilih Konfirmasi Kehadiran</option>
-														<option value="Hadir">Hadir</option>
-														<option value="Tidak Hadir">Tidak Hadir</option>
-													</select>
-
-													<button type="submit" class="button1">KIRIM UCAPAN</button>
-												</form>
-											</div>
-										</div>
+									<div class="stat-box">
+										<div class="stat-number" id="attend-count">0</div>
+										<div class="stat-label">Hadir</div>
+									</div>
+									<div class="stat-box">
+										<div class="stat-number" id="not-attend-count">0</div>
+										<div class="stat-label">Tidak Hadir</div>
 									</div>
 								</div>
 
-								<!-- Tempat Menampilkan Daftar Ucapan Masuk -->
+								<form id="wishForm">
+									<input type="text" id="name" name="name" required placeholder="Nama Anda">
+									<textarea id="message" name="message" required placeholder="Tuliskan ucapan dan doa restu..."></textarea>
+									<select id="attendance" name="attendance" required>
+										<option value="" disabled selected hidden>Konfirmasi Kehadiran</option>
+										<option value="Hadir">Hadir</option>
+										<option value="Tidak Hadir">Tidak Hadir</option>
+									</select>
+
+									<button type="submit" class="button1">KIRIM UCAPAN</button>
+								</form>
+
+								<!-- Tempat Menampilkan Daftar Ucapan -->
 								<div class="wishes-container" id="wishesContainer"></div>
 
 								<script>
-									// URL Google Apps Script Anda
 									const scriptUrl = 'https://script.google.com/macros/s/AKfycbz-K9t60b4A8ieswusOqbRhfSWT4nbIxQZh9OrfwK3UHrG93UcB2KjoRVjHhudnYa1UyA/exec';
-
-									// ID unik agar ucapan Handika tidak campur dengan Nabila
 									const memeninUrlParams = new URLSearchParams(window.location.search);
 									const weddingId = memeninUrlParams.get('id') || 'handika-fitriani';
 
@@ -1567,8 +1569,6 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 													document.getElementById('wishForm').reset();
 													submitBtn.disabled = false;
 													submitBtn.textContent = 'KIRIM UCAPAN';
-
-													// Delay 600ms lalu muat ulang daftar komentar
 													setTimeout(loadWishes, 600);
 												})
 												.catch(error => {
@@ -1585,14 +1585,12 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 											.then(data => {
 												if (!Array.isArray(data)) return;
 
-												// Update Angka Statistik
 												document.getElementById('comment-count').textContent = data.length;
 												document.getElementById('attend-count').textContent =
 													data.filter(item => item.attendance === 'Hadir').length;
 												document.getElementById('not-attend-count').textContent =
 													data.filter(item => item.attendance === 'Tidak Hadir').length;
 
-												// Render Daftar Komentar
 												const container = document.getElementById('wishesContainer');
 												container.innerHTML = '';
 
@@ -1619,7 +1617,6 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 											});
 									}
 
-									// Cegah XSS
 									function escapeHtml(text) {
 										const div = document.createElement('div');
 										div.innerText = text;
@@ -1631,9 +1628,7 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 				</div>
 			</div>
 		</div>
-		<!-- ================= END FITUR KOMENTAR & RSVP ================= -->
-
-
+		<!-- ================= END FITUR KOMENTAR & RSVP ================= -->	
 			
     
 		<div class="elementor-element elementor-element-43f1a15b e-flex e-con-boxed e-con e-parent" data-id="43f1a15b" data-element_type="container">
