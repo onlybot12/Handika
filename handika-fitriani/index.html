@@ -1346,6 +1346,295 @@ particlesJS("particles-js", {"particles":{"number":{"value":152,"density":{"enab
 					</div>
 				</div>
      -->
+
+			<!-- ================= START FITUR KOMENTAR & RSVP ================= -->
+		<div class="elementor-element elementor-element-78d10681 e-flex e-con-boxed e-con e-parent" data-id="78d10681" data-element_type="container" id="ucapan">
+			<div class="e-con-inner">
+				<div class="elementor-element elementor-element-22f57dcb e-con-full e-flex e-con e-child" data-id="22f57dcb" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+					
+					<div class="elementor-element elementor-element-8d9bb36 reveal elementor-widget elementor-widget-heading" data-id="8d9bb36" data-element_type="widget" data-widget_type="heading.default">
+						<div class="elementor-widget-container">
+							<h2 class="elementor-heading-title elementor-size-default">Ucapkan Sesuatu</h2>
+						</div>
+					</div>
+					
+					<div class="elementor-element elementor-element-3a4f7924 revealin elementor-widget elementor-widget-heading" data-id="3a4f7924" data-element_type="widget" data-widget_type="heading.default">
+						<div class="elementor-widget-container">
+							<h1 class="elementor-heading-title elementor-size-default">Berikan Ucapan &amp; Doa Restu</h1>
+						</div>
+					</div>
+
+					<div class="elementor-element elementor-element-543f32a0 revealatas elementor-widget elementor-widget-weddingpress-kit2" data-id="543f32a0" data-element_type="widget" data-widget_type="weddingpress-kit2.default">
+						<div class="elementor-widget-container">
+								<style>
+									.stats {
+										background-color: #00000000;
+										display: flex;
+										justify-content: space-around;
+										margin: 10px 0;
+										text-align: center;
+									}
+
+									.stat-box {
+										background: white;
+										width: 90px;
+										height: 90px;
+										border-radius: 8px;
+										align-content: center;
+										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+									}
+
+									.stat-number {
+										font-size: 24px;
+										font-weight: bold;
+										color: #865c00;
+									}
+
+									form#wishForm {
+										background: white;
+										padding: 20px;
+										border-radius: 8px;
+										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+									}
+
+									form#wishForm label {
+										display: block;
+										margin-bottom: 8px;
+										font-weight: bold;
+									}
+
+									form#wishForm input,
+									form#wishForm textarea,
+									form#wishForm select {
+										width: 100%;
+										padding: 10px;
+										margin-bottom: 15px;
+										border: 1px solid #ddd;
+										border-radius: 4px;
+										box-sizing: border-box;
+										color: #333;
+									}
+
+									form#wishForm textarea {
+										height: 100px;
+										resize: vertical;
+									}
+
+									.button1 {
+										background-color: #d89400;
+										color: white;
+										border: none;
+										padding: 12px 20px;
+										border-radius: 4px;
+										cursor: pointer;
+										font-size: 16px;
+										width: 100%;
+										font-weight: bold;
+									}
+
+									.button1:hover {
+										background-color: #865c00;
+									}
+
+									.wishes-container {
+										margin-top: 30px;
+										max-width: 100%;
+										height: 300px;
+										padding: 10px;
+										overflow-y: auto;
+									}
+
+									.wish {
+										max-width: 100%;
+										padding: 12px;
+										margin-bottom: 10px;
+										border-radius: 8px;
+										background-color: rgba(255, 255, 255, 0.08);
+										border: 1px solid rgba(255, 255, 255, 0.15);
+										box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+									}
+
+									.wish-name {
+										font-weight: bold;
+										color: #ffffff;
+										margin-bottom: 6px;
+										display: flex;
+										align-items: center;
+										justify-content: space-between;
+									}
+
+									.wish-message {
+										margin-bottom: 2px;
+										color: #e0e0e0;
+										white-space: pre-line;
+									}
+
+									.attendance-icon {
+										display: inline-block;
+										width: 20px;
+										height: 20px;
+										text-align: center;
+										line-height: 20px;
+										border-radius: 50%;
+										font-size: 12px;
+										color: white;
+									}
+
+									.icon-hadir {
+										background-color: #4CAF50;
+									}
+
+									.icon-tidak-hadir {
+										background-color: #f44336;
+									}
+								</style>
+
+								<div class='cui-wrapper cui-facebook cui-border' style='overflow: hidden;'>
+									<div class="stats">
+										<div class="stat-box">
+											<div class="stat-number" id="comment-count">0</div>
+											<div style="color: #444;">Ucapan</div>
+										</div>
+										<div class="stat-box">
+											<div class="stat-number" id="attend-count">0</div>
+											<div style="color: #444;">Hadir</div>
+										</div>
+										<div class="stat-box">
+											<div class="stat-number" id="not-attend-count">0</div>
+											<div style="color: #444;">Tidak Hadir</div>
+										</div>
+									</div>
+
+									<div class="cui-clearfix cui-wrap-form ">
+										<div class='cui-container-form'>
+											<div class='respond cui-clearfix'>
+												<form id="wishForm">
+													<input type="text" id="name" name="name" required placeholder="Nama Anda">
+													<textarea id="message" name="message" required placeholder="Tulis Ucapan & Doa Restu..."></textarea>
+													<select id="attendance" name="attendance" required>
+														<option value="" disabled selected hidden>Pilih Konfirmasi Kehadiran</option>
+														<option value="Hadir">Hadir</option>
+														<option value="Tidak Hadir">Tidak Hadir</option>
+													</select>
+
+													<button type="submit" class="button1">KIRIM UCAPAN</button>
+												</form>
+											</div>
+										</div>
+									</div>
+								</div>
+
+								<!-- Tempat Menampilkan Daftar Ucapan Masuk -->
+								<div class="wishes-container" id="wishesContainer"></div>
+
+								<script>
+									// URL Google Apps Script Anda
+									const scriptUrl = 'https://script.google.com/macros/s/AKfycbz-K9t60b4A8ieswusOqbRhfSWT4nbIxQZh9OrfwK3UHrG93UcB2KjoRVjHhudnYa1UyA/exec';
+
+									// ID unik agar ucapan Handika tidak campur dengan Nabila
+									const memeninUrlParams = new URLSearchParams(window.location.search);
+									const weddingId = memeninUrlParams.get('id') || 'handika-fitriani';
+
+									document.addEventListener('DOMContentLoaded', function () {
+										loadWishes();
+
+										document.getElementById('wishForm').addEventListener('submit', function (e) {
+											e.preventDefault();
+
+											const submitBtn = e.target.querySelector('button[type="submit"]');
+											submitBtn.disabled = true;
+											submitBtn.textContent = 'MENGIRIM...';
+
+											const name = document.getElementById('name').value;
+											const message = document.getElementById('message').value;
+											const attendance = document.getElementById('attendance').value;
+
+											fetch(scriptUrl, {
+												method: 'POST',
+												mode: 'no-cors',
+												headers: {
+													'Content-Type': 'application/json',
+												},
+												body: JSON.stringify({
+													action: 'add',
+													wedding_id: weddingId,
+													name: name,
+													message: message,
+													attendance: attendance
+												})
+											})
+												.then(() => {
+													document.getElementById('wishForm').reset();
+													submitBtn.disabled = false;
+													submitBtn.textContent = 'KIRIM UCAPAN';
+
+													// Delay 600ms lalu muat ulang daftar komentar
+													setTimeout(loadWishes, 600);
+												})
+												.catch(error => {
+													console.error('Error:', error);
+													submitBtn.disabled = false;
+													submitBtn.textContent = 'KIRIM UCAPAN';
+												});
+										});
+									});
+
+									function loadWishes() {
+										fetch(`${scriptUrl}?action=get&wedding_id=${encodeURIComponent(weddingId)}`)
+											.then(response => response.json())
+											.then(data => {
+												if (!Array.isArray(data)) return;
+
+												// Update Angka Statistik
+												document.getElementById('comment-count').textContent = data.length;
+												document.getElementById('attend-count').textContent =
+													data.filter(item => item.attendance === 'Hadir').length;
+												document.getElementById('not-attend-count').textContent =
+													data.filter(item => item.attendance === 'Tidak Hadir').length;
+
+												// Render Daftar Komentar
+												const container = document.getElementById('wishesContainer');
+												container.innerHTML = '';
+
+												data.reverse().forEach(wish => {
+													const wishElement = document.createElement('div');
+													wishElement.className = 'wish';
+
+													const attendanceIcon = wish.attendance === 'Hadir'
+														? '<span class="attendance-icon icon-hadir">✓</span>'
+														: '<span class="attendance-icon icon-tidak-hadir">✗</span>';
+
+													wishElement.innerHTML = `
+														<div class="wish-name">
+															<span>${escapeHtml(wish.name)}</span> 
+															${attendanceIcon}
+														</div>
+														<div class="wish-message">${escapeHtml(wish.message)}</div>
+													`;
+													container.appendChild(wishElement);
+												});
+											})
+											.catch(error => {
+												console.error('Error loading wishes:', error);
+											});
+									}
+
+									// Cegah XSS
+									function escapeHtml(text) {
+										const div = document.createElement('div');
+										div.innerText = text;
+										return div.innerHTML;
+									}
+								</script>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- ================= END FITUR KOMENTAR & RSVP ================= -->
+
+
+			
     
 		<div class="elementor-element elementor-element-43f1a15b e-flex e-con-boxed e-con e-parent" data-id="43f1a15b" data-element_type="container">
 					<div class="e-con-inner">
